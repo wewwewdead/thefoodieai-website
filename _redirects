@@ -1,0 +1,7 @@
+# Clean URLs for legal pages
+/privacy        /privacy.html   200
+/terms          /terms.html     200
+
+# Trailing slash handling (in case someone types /privacy/)
+/privacy/       /privacy.html   200
+/terms/         /terms.html     200
